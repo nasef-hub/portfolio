@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdelrhman-nasef.vercel.app/sitemap.xml
